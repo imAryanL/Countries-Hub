@@ -1,0 +1,622 @@
+/* Root Container Settings */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Main App Container */
+.App {
+  min-height: 100vh;
+  width: 100%;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header Title Styling */
+.fixed-header h1 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  white-space: normal;
+  text-align: center;
+}
+
+/* Country Card Title */
+.country-card-content h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Student Information Text */
+.student-info p {
+  margin: 0;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* Header Layout */
+header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Header Title */
+header h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  white-space: nowrap;
+}
+
+/* Search Box Container */
+.search-container {
+  width: min(150px, 100%);
+  min-width: 300px;
+}
+
+/* Search Input Field */
+.search-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #242424;
+  color: white;
+  outline: none;
+}
+
+/* Countries Grid Layout */
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 2rem;
+  padding: 0.5rem;
+}
+
+/* Individual Country Card */
+.country-card {
+  background-color: #222225;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+/* Country Card Hover Effect */
+.country-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Country Flag Image */
+.country-flag {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Country Card Content Container */
+.country-card-content {
+  padding: 1rem;
+}
+
+/* Country Card Title */
+.country-card-content h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+}
+
+/* Country Card Information Text */
+.country-card-info p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+/* Country Detail Page Container */
+.country-detail {
+  max-width: min(800px, 95%);
+  margin: 0 auto;
+  padding: 2rem;
+  background: #242424;
+  border-radius: 12px;
+
+}
+
+/* Detail Content Layout */
+.detail-content {
+  text-align: center;
+}
+
+/* Detail Page Title */
+.detail-content h2 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+/* Detail Page Subtitle */
+.detail-content h3 {
+  font-size: 1.2rem;
+  color: #888;
+  margin-bottom: 2rem;
+}
+
+/* Country Information Grid Layout */
+.country-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+/* Information Section Box */
+.info-section {
+  background-color: #3e3c44;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+/* Information Section Headers */
+.info-section h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.5rem;
+}
+
+/* Information Section Text */
+.info-section p {
+  margin: 0.7rem 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Detail Page Flag Image */
+.country-detail .country-flag {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin: 0 auto;
+  
+}
+
+/* Back Button Styling */
+.back-button {
+  background-color: #3e3c44;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  transition: background 0.2s;
+  font-weight: bold;
+}
+
+/* Back Button Hover Effect */
+.back-button:hover {
+  background: #5a5a5a;
+}
+
+/* Fixed Header Layout */
+.fixed-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #2b2a2f;
+  padding: 1rem 2rem;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  flex-wrap: wrap;
+}
+
+/* Student Info Container */
+.student-info {
+  margin-left: auto;
+  text-align: right;
+  color: #ffffff;
+}
+
+/* Student Info Text */
+.student-info p {
+  margin: 0;
+  line-height: 1.4;
+  font-weight: bold;
+}
+
+/* Main Content Adjustment for Fixed Header */
+main {
+  margin-top: 100px;
+  padding: 1rem;
+}
+
+/* Fixed Header Title */
+.fixed-header h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  white-space: nowrap;
+  margin: 0;
+}
+
+
+
+/* Filter Container Layout */
+.filter-container {
+  position: relative;
+  margin-left: 1rem;
+}
+
+/* Filter Button Styling */
+.filter-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hamburger Menu Icon */
+.hamburger-icon {
+  width: 24px;
+  height: 18px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hamburger Menu Lines */
+.hamburger-icon span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: white;
+  transition: 0.3s;
+}
+
+/* Filter Menu Dropdown */
+.filter-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background: #242424;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  min-width: 200px;
+  transform-origin: top left;
+}
+
+/* Filter Menu Select Boxes */
+.filter-menu select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.8rem;
+  background: #333;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+  cursor: pointer;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Last Select Box in Filter Menu */
+.filter-menu select:last-child {
+  margin-bottom: 0;
+}
+
+/* Filter Menu Select Hover State */
+.filter-menu select:hover {
+  background: #3a3a3a;
+}
+
+/* Filter Menu Select Focus State */
+.filter-menu select:focus {
+  outline: none;
+  border-color: #666;
+}
+
+/* Side Menu Container */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 300px;
+  height: 100vh;
+  background-color: #47464e;
+  padding: 2rem;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  z-index: 1001;
+  overflow-x: hidden;
+  visibility: hidden;
+}
+
+/* Side Menu Open State */
+.side-menu.open {
+  left: 0;
+  visibility: visible;
+}
+
+/* Filter Options Container */
+.filter-options {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Filter Options Header */
+.filter-options h3 {
+  color: white;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Filter Options Select Boxes */
+.filter-options select {
+  width: 100%;
+  padding: 1.2rem;
+  background-color: #323137;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='white' d='M2 4l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+
+/* Filter Options Items */
+.filter-options option {
+  padding: 0.8rem;
+}
+
+/* First Option in Filter */
+.filter-options option:first-child {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 2rem;
+}
+
+/* Filter Select Hover State */
+.filter-options select:hover {
+  background-color: #27262b;
+}
+
+/* Filter Select Focus State */
+.filter-options select:focus {
+  outline: none;
+  border-color: #666;
+}
+
+/* Filter Options Layout */
+.filter-options {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Filter Header Layout */
+.filter-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(182, 38, 38, 0.1);
+}
+
+/* Filter Back Button */
+.filter-back-button {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  background-color: #323137;
+  align-self: flex-start;
+  margin-top: -10px;
+  font-weight: bold;
+}
+
+/* Filter Options Container */
+.filter-options {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Filter Header Layout */
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(254, 254, 254, 0.1);
+}
+
+/* Close Filter Button */
+.close-filter {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+/* Close Filter Hover Effect */
+.close-filter:hover {
+  opacity: 0.8;
+}
+
+/* Add media queries for smaller screens */
+@media screen and (max-width: 768px) {
+  .fixed-header {
+    padding: 0.5rem;
+  }
+
+  .student-info {
+    display: none;
+  }
+
+  main {
+    margin-top: 120px;
+  }
+
+  .side-menu {
+    width: 100%;
+  }
+
+  .filter-options {
+    margin-top: 40px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .fixed-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .search-container {
+    width: 100%;
+  }
+
+  .filter-container {
+    margin: 0;
+  }
+
+  .country-detail .country-flag {
+    max-width: 100%;
+  }
+
+  .info-section {
+    padding: 1rem;
+  }
+}
+
+
+.charts-container {
+  display: grid;
+  grid-template-columns: 1fr;  /* Changed to single column for full width */
+  gap: 3rem;  /* Increased gap between charts */
+  margin: 2rem 0;
+}
+
+.chart-wrapper {
+  background: #2b2a2f;  /* Slightly lighter background for better contrast */
+  padding: 2rem;  /* Increased padding */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-height: 400px;  /* Increased minimum height */
+}
+
+.chart-wrapper h3 {
+  text-align: center;
+  margin-bottom: 2rem;  /* Increased margin */
+  color: #ffffff;
+  font-size: 1.4rem;  /* Larger font size */
+}
+
+.charts-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.chart-insights {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 1rem;
+  border-radius: 6px;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.data-analysis {
+  background-color: #2b2a2f;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.data-analysis h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.data-analysis ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.data-analysis li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.data-analysis li:last-child {
+  border-bottom: none;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chart-type-btn {
+  padding: 0.5rem 1rem;
+  background: #3e3c44;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.chart-type-btn:hover {
+  background: #4a4852;
+}
+
+.chart-type-btn.active {
+  background: #8884d8;
+}
