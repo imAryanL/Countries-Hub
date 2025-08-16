@@ -8,7 +8,7 @@ A sophisticated web application that transforms complex country data into engagi
 
 ## ✨ Features
 
-### �� **Interactive Data Visualization**
+### **Interactive Data Visualization**
 - **Dynamic Charts** - Toggle between line and bar charts for population comparisons
 - **Regional Language Analysis** - Bar charts showing language distribution across regions
 - **Population Comparisons** - Easy-to-read visualizations of neighboring countries
@@ -43,7 +43,7 @@ A sophisticated web application that transforms complex country data into engagi
 4. **Compare Data** - Use charts to analyze population and language patterns
 5. **Navigate Seamlessly** - Move between dashboard and detail views effortlessly
 
-## �� How to Run
+## How to Run
 
 ### **Using Terminal (Recommended)**
 
@@ -72,7 +72,7 @@ If `npm run dev` doesn't work, try:
 npm start
 ```
 
-## ��️ Architecture
+## Architecture
 
 ### **Component Structure**
 - **Dashboard View** - Main listing with charts and country overviews
@@ -140,10 +140,4 @@ Watch the Global Countries Hub in action:
 
 This project is licensed under the Apache License, Version 2.0.
 
----
 
-**🌍 Ready to explore the world through data? Start discovering countries with interactive charts and visualizations! 🚀**
-
----
-
-**This project showcases advanced web development skills including API integration, data visualization, React routing, and professional user experience design. Perfect for demonstrating full-stack capabilities and modern web development practices!** ✨
